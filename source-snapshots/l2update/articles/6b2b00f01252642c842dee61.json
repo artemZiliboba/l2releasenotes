@@ -1,0 +1,517 @@
+{
+  "article": {
+    "categoryBoard": {
+      "boardAlias": "l2update",
+      "boardConfigRef": "6391373586043d35401d880c",
+      "boardName": "업데이트",
+      "boardNameI18N": {},
+      "boardSdkUrlPattern": null,
+      "boardState": "published",
+      "boardType": "Notice",
+      "boardUrlPattern": "https://lineage2.plaync.com/board/{boardAlias}/view?articleId={articleId}",
+      "docMetaVersion": "0.0.2",
+      "hierarchy": {
+        "friend": null,
+        "parent": null,
+        "root": null,
+        "subTree": {
+          "treeId": null,
+          "treeRoot": null
+        }
+      },
+      "id": "6391373486043d35401d8728",
+      "language": "",
+      "meta": {
+        "version": "0.0.2"
+      },
+      "metaTags": [
+        "lobby",
+        "searchAllowed"
+      ],
+      "serviceReserved": {
+        "reserved1": {},
+        "reserved2": {},
+        "reserved3": {},
+        "reserved4": {},
+        "serviceReserved": {}
+      },
+      "snow": {
+        "boardId": 2,
+        "parentBoardId": 0,
+        "rootBoardId": 0
+      },
+      "weight": 0
+    },
+    "content": {
+      "attachments": {
+        "files": [],
+        "thumbnailUrl": ""
+      },
+      "boardRef": "6391373486043d35401d8728",
+      "content": "<div data-contents-type=\"text\"><strong>리니지2 고객님, 안녕하세요.</strong></div><div data-contents-type=\"text\"><br class=\"ProseMirror-trailingBreak\"></div><div data-contents-type=\"text\">리니지2를 사랑해주시는 고객님들께 감사의 말씀을 드리며,</div><div data-contents-type=\"text\">12월 23일(수) 업데이트 사항을 다음과 같이 안내해 드립니다.</div><div data-contents-type=\"text\"><br class=\"ProseMirror-trailingBreak\"></div><div data-contents-type=\"text\"><br class=\"ProseMirror-trailingBreak\"></div><div data-contents-type=\"text\"><span style=\"color: rgb(0, 112, 192);\"><strong>[드래곤 무기]</strong></span></div><div data-contents-type=\"text\">1. 드래곤 무기의 옵션을 상향 조정하였습니다.</div><div data-contents-type=\"text\">- 대상 무기: 안타라스, 발라카스, 파푸리온, 린드비오르 &nbsp;</div><div data-contents-type=\"text\">- 정령탄/마정탄 사용 시 대미지와 넉다운 발동 확률을 다음과 같이 상향 조정하였습니다.</div><div class=\"tableWrapper\"><table class=\"first-row first-col no-vband\"><colgroup><col><col><col><col></colgroup><tbody><tr><td style=\"padding: 4px 8px; background-color: black;\"><div data-contents-type=\"text\" style=\"text-align: center;\"><span style=\"color: white;\"><strong>인챈트 단계</strong></span></div></td><td style=\"padding: 4px 8px; background-color: black;\"><div data-contents-type=\"text\" style=\"text-align: center;\"><span style=\"color: white;\"><strong>정령탄/마정탄 대미지</strong></span></div></td><td style=\"padding: 4px 8px; background-color: black;\"><div data-contents-type=\"text\" style=\"text-align: center;\"><span style=\"color: white;\"><strong>일반 공격 시 넉다운 발동 확률</strong></span></div></td><td style=\"padding: 4px 8px; background-color: black;\"><div data-contents-type=\"text\" style=\"text-align: center;\"><span style=\"color: white;\"><strong>스킬 공격 시 넉다운 발동 확률</strong></span></div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">0</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">20% → 40%</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">5% → 20%</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">10% → 30%</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">1</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">22% → 41%</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">6% → 21%</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">12% → 31%</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">2</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">24% → 42%</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">7% → 22%</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">14% → 32%</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">3</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">26% → 43%</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">9% → 23%</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">16% → 33%</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">4</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">28% → 44%</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">11% → 24%</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">18% → 34%</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">5</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">30% → 45%</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">12% → 25%</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">20% → 35%</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">6</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">32% → 46%</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">13% → 26%</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">22% → 36%</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">7</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">34% → 47%</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">14% → 27%</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">24% → 37%</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">8</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">36% → 48%</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">16% → 28%</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">26% → 38%</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">9</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">38% → 49%</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">18% → 29%</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">28% → 39%</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">10</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">40% → 50%</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">20% → 30%</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">30% → 40%</div></td></tr></tbody></table></div><div data-contents-type=\"text\"><br class=\"ProseMirror-trailingBreak\"></div><div data-contents-type=\"text\">2. +2~+4 드래곤 무기로 스킬 공격 시 버프·디버프 발동 확률이 툴팁에 안내된 수치보다 높게 적용되던 문제를 수정하였습니다.</div><div data-contents-type=\"text\"><br class=\"ProseMirror-trailingBreak\"></div><div data-contents-type=\"text\"><br class=\"ProseMirror-trailingBreak\"></div><div data-contents-type=\"text\"><span style=\"color: rgb(0, 112, 192);\"><strong>[이벤트 - 출석 체크]</strong></span></div><div data-contents-type=\"text\">1. 2027년 1월 20일(수) 정기 점검까지 4주간 출석 체크 이벤트를 진행합니다.</div><div class=\"tableWrapper\"><table class=\"first-row first-col no-vband docx_a4\"><colgroup><col><col><col></colgroup><tbody><tr><td style=\"padding: 4px 8px; background-color: black;\"><div data-contents-type=\"text\" style=\"text-align: center;\"><span style=\"color: white;\"><strong>일자</strong></span></div></td><td style=\"padding: 4px 8px; background-color: black;\"><div data-contents-type=\"text\" style=\"text-align: center;\"><span style=\"color: white;\"><strong>보상 아이템</strong></span></div></td><td style=\"padding: 4px 8px; background-color: black;\"><div data-contents-type=\"text\" style=\"text-align: center;\"><span style=\"color: white;\"><strong>수량</strong></span></div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">1</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">주간 소모품 상자(기간제) [각인]</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">1</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">2</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">성장 지원 팩(기간제) [각인]</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">1</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">3</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">메리크리스마스 선물 상자(기간제) [각인]</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">1</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">4</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">특수 사냥터 추가 입장 아이템 교환 티켓(기간제) [각인]</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">1</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">5</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">인형 소환권(일반~영웅) - 11회(기간제) [각인]</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">2</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">6</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">캐릭터 성장 아이템 선택권(기간제) [각인]</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">1</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">7</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">장인의 버서커 주문서(기간제) [각인]</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">500</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">8</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">주간 소모품 상자(기간제) [각인]</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">1</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">9</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">성장 지원 팩(기간제) [각인]</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">1</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">10</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">2027 해피뉴이어 상자(기간제) [각인]</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">1</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">11</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">특수 사냥터 추가 입장 아이템 교환 티켓(기간제) [각인]</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">1</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">12</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">인형 소환권(일반~영웅) - 11회(기간제) [각인]</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">2</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">13</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">캐릭터 성장 아이템 선택권(기간제) [각인]</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">1</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">14</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">잠재력 강화제 [각인]</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">20</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">15</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">주간 소모품 상자(기간제) [각인]</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">1</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">16</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">성장 지원 팩(기간제) [각인]</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">1</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">17</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">드래곤의 특별한 영약/열매 Lv3 선택권(기간제) [각인]</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">300</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">18</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">특수 사냥터 추가 입장 아이템 교환 티켓(기간제) [각인]</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">1</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">19</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">인형 소환권(일반~영웅) - 11회(기간제) [각인]</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">2</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">20</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">캐릭터 성장 아이템 선택권(기간제) [각인]</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">1</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">21</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">초월 강화석(기간제) [각인]</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">1</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">22</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">주간 소모품 상자(기간제) [각인]</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">1</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">23</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">성장 지원 팩(기간제) [각인]</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">1</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">24</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">드래곤의 특별한 영약/열매 Lv3 선택권(기간제) [각인]</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">300</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">25</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">특수 사냥터 추가 입장 아이템 교환 티켓(기간제) [각인]</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">1</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">26</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">인형 소환권(일반~영웅) - 11회(기간제) [각인]</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">2</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">27</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">캐릭터 성장 아이템 선택권(기간제) [각인]</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">1</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">28</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">영웅 인형 소환권 &amp; 전설 인형 소환권 조각 상자(기간제) [각인]</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">1</div></td></tr></tbody></table></div><div data-contents-type=\"text\">- ‘메리크리스마스 선물 상자(기간제) [각인]’, ‘2027 해피뉴이어 상자(기간제) [각인]’ 아이템을 사용하면 다음 목록의 아이템을 확정 획득할 수 있습니다.</div><div class=\"tableWrapper\"><table class=\"first-row first-col no-vband docx_a4\"><colgroup><col><col></colgroup><tbody><tr><td style=\"padding: 4px 8px; background-color: black;\"><div data-contents-type=\"text\" style=\"text-align: center;\"><span style=\"color: white;\"><strong>아이템명</strong></span></div></td><td style=\"padding: 4px 8px; background-color: black;\"><div data-contents-type=\"text\" style=\"text-align: center;\"><span style=\"color: white;\"><strong>확정 획득 아이템</strong></span></div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">메리크리스마스 선물 상자(기간제) [각인]</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">드래곤의 특별한 열매 Lv3(기간제) [각인] 200개<br>드래곤의 특별한 영약 Lv3(기간제) [각인] 200개<br>성장의 룬 조각 [각인] 100개<br>아덴 연구 일지(기간제) [각인] 1개</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">2027 해피뉴이어 상자(기간제) [각인]</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">드래곤의 특별한 열매 Lv3(기간제) [각인] 200개<br>드래곤의 특별한 영약 Lv3(기간제) [각인] 200개<br>마스터 컬렉션 증표 [각인] 2,027개<br>인형 소환권(희귀) - 1회(기간제) [각인] 1개</div></td></tr></tbody></table></div><div data-contents-type=\"text\">- 출석 체크에서 획득한 기간제 아이템과 버프 스킬은 2027년 1월 20일(수) 정기 점검에 일괄 삭제됩니다.</div><div data-contents-type=\"text\"><br class=\"ProseMirror-trailingBreak\"></div><div data-contents-type=\"text\"><br class=\"ProseMirror-trailingBreak\"></div><div data-contents-type=\"text\"><span style=\"color: rgb(0, 112, 192);\"><strong>[이벤트 - 연말 스페셜 리워드 큐브]</strong></span></div><div data-contents-type=\"text\">1. 2026년 12월 30일(수) 정기 점검까지 L2 스토어에서 ‘연말 스페셜 리워드 큐브 - 7회(기간제) [각인]’을 구매할 수 있습니다.</div><div class=\"tableWrapper\"><table class=\"first-row first-col no-vband docx_a4\"><colgroup><col><col><col><col></colgroup><tbody><tr><td style=\"padding: 4px 8px; background-color: black;\"><div data-contents-type=\"text\" style=\"text-align: center;\"><span style=\"color: white;\"><strong>상품명</strong></span></div></td><td style=\"padding: 4px 8px; background-color: black;\"><div data-contents-type=\"text\" style=\"text-align: center;\"><span style=\"color: white;\"><strong>판매 기간</strong></span></div></td><td style=\"padding: 4px 8px; background-color: black;\"><div data-contents-type=\"text\" style=\"text-align: center;\"><span style=\"color: white;\"><strong>비용</strong></span></div></td><td style=\"padding: 4px 8px; background-color: black;\"><div data-contents-type=\"text\" style=\"text-align: center;\"><span style=\"color: white;\"><strong>구매 제한</strong></span></div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">연말 스페셜 리워드 큐브 - 7회(기간제) [각인]</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">12/23 ~ 12/30</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">아데나 100개</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">계정당 1회</div></td></tr></tbody></table></div><div data-contents-type=\"text\">- ‘연말 스페셜 리워드 큐브 - 7회(기간제) [각인]’은 최대 7회 사용할 수 있으며, 사용할 때마다 ‘연말 선물 상자(기간제) [각인]’ 1개를 획득합니다.</div><div data-contents-type=\"text\">- 큐브를 3회째 사용하면 ‘연말 피날레 선물 상자(기간제) [각인]’ 1개를 획득할 수 있습니다.</div><div data-contents-type=\"text\">- 상자를 사용하면 다음 목록의 아이템을 확정 획득할 수 있습니다.</div><div class=\"tableWrapper\"><table class=\"first-row first-col no-vband docx_a4\"><colgroup><col><col></colgroup><tbody><tr><td style=\"padding: 4px 8px; background-color: black;\"><div data-contents-type=\"text\" style=\"text-align: center;\"><span style=\"color: white;\"><strong>아이템명</strong></span></div></td><td style=\"padding: 4px 8px; background-color: black;\"><div data-contents-type=\"text\" style=\"text-align: center;\"><span style=\"color: white;\"><strong>확정 획득 아이템</strong></span></div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">연말 선물 상자(기간제) [각인]</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">마스터 컬렉션 증표/염료/잠재력 강화제 교환권(기간제) [각인] 1개<br>크리스마스 변신 주문서(기간제) [각인] 10개</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">연말 피날레 선물 상자(기간제) [각인]</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">인형 소환권(일반~영웅) - 11회(기간제) [각인] 5개<br>크리스마스 변신 주문서(기간제) [각인] 25개</div></td></tr></tbody></table></div><div data-contents-type=\"text\">- ‘마스터 컬렉션 증표/염료/잠재력 강화제 교환권(기간제) [각인]’ 아이템을 사용하면 아래 아이템 중 1종을 선택하여 교환할 수 있습니다.</div><div class=\"tableWrapper\"><table class=\"first-row first-col no-vband docx_a4\"><colgroup><col><col></colgroup><tbody><tr><td style=\"padding: 4px 8px; background-color: black;\"><div data-contents-type=\"text\" style=\"text-align: center;\"><span style=\"color: white;\"><strong>교환 아이템</strong></span></div></td><td style=\"padding: 4px 8px; background-color: black;\"><div data-contents-type=\"text\" style=\"text-align: center;\"><span style=\"color: white;\"><strong>필요 교환권</strong></span></div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">마스터 컬렉션 증표 [각인] 204개</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">1개</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">염료 강화제 [각인] 5개</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">1개</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">잠재력 강화제 [각인] 5개</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">1개</div></td></tr></tbody></table></div><div data-contents-type=\"text\">- 이벤트에서 획득한 기간제 큐브, 상자 및 보상 아이템은 2026년 12월 30일(수) 정기 점검에 일괄 삭제됩니다.</div><div data-contents-type=\"text\"><br class=\"ProseMirror-trailingBreak\"></div><div data-contents-type=\"text\"><br class=\"ProseMirror-trailingBreak\"></div><div data-contents-type=\"text\"><span style=\"color: rgb(0, 112, 192);\"><strong>[L2 스토어]</strong></span></div><div data-contents-type=\"text\">1. 2027년 1월 6일(수) 정기 점검까지 L2 스토어에서 신규 상품을 판매합니다.</div><div class=\"tableWrapper\"><table class=\"first-row first-col no-vband docx_a4\"><colgroup><col><col><col><col><col></colgroup><tbody><tr><td style=\"padding: 4px 8px; background-color: black;\"><div data-contents-type=\"text\" style=\"text-align: center;\"><span style=\"color: white;\"><strong>카테고리</strong></span></div></td><td style=\"padding: 4px 8px; background-color: black;\"><div data-contents-type=\"text\" style=\"text-align: center;\"><span style=\"color: white;\"><strong>상품명</strong></span></div></td><td style=\"padding: 4px 8px; background-color: black;\"><div data-contents-type=\"text\" style=\"text-align: center;\"><span style=\"color: white;\"><strong>판매 기간</strong></span></div></td><td style=\"padding: 4px 8px; background-color: black;\"><div data-contents-type=\"text\" style=\"text-align: center;\"><span style=\"color: white;\"><strong>비용(엘코인)</strong></span></div></td><td style=\"padding: 4px 8px; background-color: black;\"><div data-contents-type=\"text\" style=\"text-align: center;\"><span style=\"color: white;\"><strong>구매 제한</strong></span></div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">이벤트샵</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">변신 각인서 패키지(기간제) [각인]</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">12/23 ~ 1/6</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">8,000</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">계정당 주간 1회</div></td></tr></tbody></table></div><div data-contents-type=\"text\">- 구매 제한 횟수는 매주 수요일 정기 점검 시 초기화됩니다.</div><div data-contents-type=\"text\">- ‘변신 각인서 패키지(기간제) [각인]’ 아이템을 사용하면 다음 목록의 아이템을 확정 획득할 수 있습니다.</div><div class=\"tableWrapper\"><table class=\"first-row first-col no-vband docx_a4\"><colgroup><col><col></colgroup><tbody><tr><td colspan=\"2\" style=\"padding: 4px 8px; background-color: black;\"><div data-contents-type=\"text\" style=\"text-align: center;\"><span style=\"color: white;\"><strong>확정 획득 아이템</strong></span></div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">변신 각인서 선택권(기간제) [각인] 1개</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">기란의 인장 100개</div></td></tr></tbody></table></div><div data-contents-type=\"text\">- ‘변신 각인서 선택권(기간제) [각인]’ 아이템을 사용하면 아래 목록을 선택하여 교환할 수 있습니다.</div><div class=\"tableWrapper\"><table class=\"first-row first-col no-vband docx_a4\"><colgroup><col><col></colgroup><tbody><tr><td colspan=\"2\" style=\"padding: 4px 8px; background-color: black;\"><div data-contents-type=\"text\" style=\"text-align: center;\"><span style=\"color: white;\"><strong>선택 가능 아이템</strong></span></div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">퍼플 카우보이 변신 각인서</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">블러드 노블레스 변신 각인서</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">와일드 울프 변신 각인서</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">화이트 노블레스 변신 각인서</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">하이 프리스트 변신 각인서</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">캐러밴 변신 각인서</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">블루 머스킷티어 변신 각인서</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">발키리 변신 각인서</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">닌자 어쌔신 변신 각인서</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\"><br class=\"ProseMirror-trailingBreak\"></div></td></tr></tbody></table></div><div data-contents-type=\"text\">- ‘변신 각인서 패키지(기간제) [각인]’, ‘변신 각인서 선택권(기간제) [각인]’ 아이템은 2027년 1월 13일(수) 정기 점검에 일괄 삭제됩니다.</div><div data-contents-type=\"text\"><br class=\"ProseMirror-trailingBreak\"></div><div data-contents-type=\"text\"><br class=\"ProseMirror-trailingBreak\"></div><div data-contents-type=\"text\"><span style=\"color: rgb(0, 112, 192);\"><strong>[특수 제작]</strong></span></div><div data-contents-type=\"text\">1. 2027년 1월 6일(수) 정기 점검까지 ‘기란의 인장’ 또는 ‘아데나’를 비용으로 제작할 수 있는 제작 상품 2종을 추가하였습니다.</div><div class=\"tableWrapper\"><table class=\"first-row first-col no-vband docx_a4\"><colgroup><col><col><col><col><col></colgroup><tbody><tr><td style=\"padding: 4px 8px; background-color: black;\"><div data-contents-type=\"text\" style=\"text-align: center;\"><span style=\"color: white;\"><strong>제작명</strong></span></div></td><td colspan=\"2\" style=\"padding: 4px 8px; background-color: black;\"><div data-contents-type=\"text\" style=\"text-align: center;\"><span style=\"color: white;\"><strong>제작 아이템</strong></span></div></td><td style=\"padding: 4px 8px; background-color: black;\"><div data-contents-type=\"text\" style=\"text-align: center;\"><span style=\"color: white;\"><strong>제작 비용</strong></span></div></td><td style=\"padding: 4px 8px; background-color: black;\"><div data-contents-type=\"text\" style=\"text-align: center;\"><span style=\"color: white;\"><strong>제작 제한</strong></span></div></td></tr><tr><td rowspan=\"2\" style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">드래곤 버서커 변신 각인서</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">드래곤 버서커 변신 각인서 1개</div></td><td rowspan=\"2\" style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">중 1종 획득</div></td><td rowspan=\"2\" style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">기란의 인장 1개</div></td><td rowspan=\"2\" style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">서버당 1일 1회</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">드래곤 버서커 변신 주문서 1개</div></td></tr><tr><td rowspan=\"2\" style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">드래곤 버서커 변신 각인서</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">드래곤 버서커 변신 각인서 [각인] 1개</div></td><td rowspan=\"2\" style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">중 1종 획득</div></td><td rowspan=\"2\" style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">아데나 5,000,000개</div></td><td rowspan=\"2\" style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">서버당 1일 1회</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">드래곤 버서커 변신 주문서 [각인] 1개</div></td></tr></tbody></table></div><div data-contents-type=\"text\"><br class=\"ProseMirror-trailingBreak\"></div><div data-contents-type=\"text\"><br class=\"ProseMirror-trailingBreak\"></div><div data-contents-type=\"text\"><span style=\"color: rgb(0, 112, 192);\"><strong>[그 외 변경사항]</strong></span></div><div data-contents-type=\"text\">1. 2차 전직 클래스에게 클래스 랭킹 보상이 지급되는 문제를 수정하였습니다.</div><div data-contents-type=\"text\"><br class=\"ProseMirror-trailingBreak\"></div><div data-contents-type=\"text\">2. 무게 페널티 Lv3 스킬 설명에 퀘스트를 진행할 수 없다는 문구를 삭제하였습니다.</div><div data-contents-type=\"text\"><br class=\"ProseMirror-trailingBreak\"></div><div data-contents-type=\"text\"><br class=\"ProseMirror-trailingBreak\"></div><div data-contents-type=\"text\">고객 여러분께서는 위 내용을 확인하시어 원활하게 게임 진행하시길 바랍니다.</div><div data-contents-type=\"text\">고맙습니다.</div><div data-contents-type=\"text\"><br class=\"ProseMirror-trailingBreak\"></div><div data-contents-type=\"text\"><a href=\"https://lounge.ncpurple.com/\"><div class=\"fr-image\" contenteditable=\"false\" data-contents-json=\"{&quot;src&quot;:&quot;https://assets.playnccdn.com/static-conti/1698872407960.jpeg&quot;,&quot;width&quot;:null,&quot;height&quot;:null}\" data-contents-type=\"image\"><div class=\"fe-image-inner\"><img src=\"https://assets.playnccdn.com/static-conti/1698872407960.jpeg\" alt=\"Purple_Lounge_FooterBanner_02_attract_KR.jpg\"></div></div></a></div><div data-contents-type=\"text\"><br class=\"ProseMirror-trailingBreak\"></div>",
+      "contentSize": 35821,
+      "deleteReasonCode": 0,
+      "deleteReasonComment": null,
+      "docMetaVersion": "0.0.3",
+      "id": "6b2b00f01252642c842dee61",
+      "ip": "0.0.0.0",
+      "meta": {
+        "version": "0.0.3"
+      },
+      "serviceReserved": {
+        "reserved1": {},
+        "reserved2": {},
+        "reserved3": {},
+        "reserved4": {},
+        "serviceReserved": {}
+      },
+      "tags": [],
+      "userAgent": null,
+      "userPlatform": null,
+      "zone": "ncs"
+    },
+    "contentMeta": {
+      "boardRef": "6391373486043d35401d8728",
+      "categoryBoard": {
+        "boardAlias": "l2update",
+        "boardConfigRef": "6391373586043d35401d880c",
+        "boardName": "업데이트",
+        "boardNameI18N": {},
+        "boardSdkUrlPattern": null,
+        "boardState": "published",
+        "boardType": "Notice",
+        "boardUrlPattern": "https://lineage2.plaync.com/board/{boardAlias}/view?articleId={articleId}",
+        "docMetaVersion": "0.0.2",
+        "hierarchy": {
+          "friend": null,
+          "parent": null,
+          "root": null,
+          "subTree": {
+            "treeId": null,
+            "treeRoot": null
+          }
+        },
+        "id": "6391373486043d35401d8728",
+        "language": "",
+        "meta": {
+          "version": "0.0.2"
+        },
+        "metaTags": [
+          "lobby",
+          "searchAllowed"
+        ],
+        "serviceReserved": {
+          "reserved1": {},
+          "reserved2": {},
+          "reserved3": {},
+          "reserved4": {},
+          "serviceReserved": {}
+        },
+        "snow": {
+          "boardId": 2,
+          "parentBoardId": 0,
+          "rootBoardId": 0
+        },
+        "weight": 0
+      },
+      "contentTypeCode": 1,
+      "docMetaVersion": "0.0.3",
+      "emoticonUrl": "https://vod.plaync.com/lineage2/board/lineage2_admin.png",
+      "groupId": "",
+      "hasAttachments": false,
+      "hierarchy": {
+        "parent": "",
+        "reactionParent": "",
+        "root": ""
+      },
+      "id": "6b2b00f01252642c842dee61",
+      "idNumberHierarchy": {
+        "parent": "",
+        "reactionParent": "",
+        "root": ""
+      },
+      "largeSummary": null,
+      "meta": {
+        "version": "0.0.3"
+      },
+      "metaTags": [
+        "NoticeFeedbackSurvey",
+        "HideVoteCount",
+        "ArticleTemplate",
+        "CommentUiOff"
+      ],
+      "reactions": {
+        "commentCount": 0,
+        "dislikeCount": 0,
+        "likeCount": 0,
+        "recommendCount": 0,
+        "recommendDownCount": 0,
+        "recommendUpCount": 0,
+        "replyCount": 0,
+        "reportCount": 0,
+        "scrapCount": 0,
+        "viewCount": 934,
+        "voteCount": 0
+      },
+      "recentCommentWriter": null,
+      "reservedFields": null,
+      "rootBoard": null,
+      "rootBoardRef": "6391373486043d35401d8728",
+      "searchSummary": null,
+      "serviceRef": "638ed2ebb73f050c67d81732",
+      "snow": {
+        "contentId": 50045846
+      },
+      "statusCode": 1,
+      "summary": " ",
+      "thumbnailUrl": null,
+      "thumbnailUrlList": [],
+      "timestamps": {
+        "commentedAt": "1970-01-01T00:00:00.001Z",
+        "commentedEpoch": 0,
+        "localOffsetHours": 0,
+        "postDateTime": "2026-12-22 23:00:00.395",
+        "postedAt": "2026-12-22T23:00:00.395Z",
+        "postedEpoch": 1797980400,
+        "publishedAt": "2026-12-22T23:00:00.395Z",
+        "publishedDateTime": null,
+        "updateDateTime": "2026-12-22 23:00:23.822",
+        "updatedAt": "2026-12-22T23:00:23.822Z",
+        "updatedEpoch": 1797980423,
+        "version": "0.0.3"
+      },
+      "title": "[말하는섬] 12월 23일(수) 업데이트 안내",
+      "userReactionCodes": [],
+      "visibilityCode": 1,
+      "voteRef": null,
+      "writer": {
+        "admin": true,
+        "gameUser": {
+          "communityLevel": {
+            "level": 0,
+            "levelKey": null,
+            "rank": 0,
+            "score": 0
+          },
+          "gameCharacterId": "",
+          "gameCharacterName": "",
+          "gameCode": 0,
+          "gameGroupId": "",
+          "gameGroupMemberRank": "",
+          "gameServerId": "",
+          "gameUniqueGroupId": "",
+          "gameUserUid": ""
+        },
+        "loginUser": {
+          "admin": true,
+          "banned": false,
+          "name": "admin",
+          "serviceCode": "13",
+          "uid": "*****"
+        }
+      },
+      "zone": "ncs"
+    },
+    "idNumberHierarchy": null,
+    "rootBoard": null
+  },
+  "article_id": "6b2b00f01252642c842dee61",
+  "full_article_verified": true,
+  "note": "Full official article detail, including HTML body.",
+  "record": {
+    "boardRef": "6391373486043d35401d8728",
+    "categoryBoard": {
+      "boardAlias": "l2update",
+      "boardConfigRef": "6391373586043d35401d880c",
+      "boardName": "업데이트",
+      "boardNameI18N": {},
+      "boardSdkUrlPattern": null,
+      "boardState": "published",
+      "boardType": "Notice",
+      "boardUrlPattern": "https://lineage2.plaync.com/board/{boardAlias}/view?articleId={articleId}",
+      "docMetaVersion": "0.0.2",
+      "hierarchy": {
+        "friend": null,
+        "parent": null,
+        "root": null,
+        "subTree": {
+          "treeId": null,
+          "treeRoot": null
+        }
+      },
+      "id": "6391373486043d35401d8728",
+      "language": "",
+      "meta": {
+        "version": "0.0.2"
+      },
+      "metaTags": [
+        "lobby",
+        "searchAllowed"
+      ],
+      "serviceReserved": {
+        "reserved1": {},
+        "reserved2": {},
+        "reserved3": {},
+        "reserved4": {},
+        "serviceReserved": {}
+      },
+      "snow": {
+        "boardId": 2,
+        "parentBoardId": 0,
+        "rootBoardId": 0
+      },
+      "weight": 0
+    },
+    "contentTypeCode": 1,
+    "docMetaVersion": "0.0.3",
+    "emoticonUrl": "https://vod.plaync.com/lineage2/board/lineage2_admin.png",
+    "groupId": "",
+    "hasAttachments": false,
+    "hierarchy": {
+      "parent": "",
+      "reactionParent": "",
+      "root": ""
+    },
+    "id": "6b2b00f01252642c842dee61",
+    "idNumberHierarchy": {
+      "parent": "",
+      "reactionParent": "",
+      "root": ""
+    },
+    "largeSummary": null,
+    "meta": {
+      "version": "0.0.3"
+    },
+    "metaTags": [
+      "NoticeFeedbackSurvey",
+      "HideVoteCount",
+      "ArticleTemplate",
+      "CommentUiOff"
+    ],
+    "reactions": {
+      "commentCount": 0,
+      "dislikeCount": 0,
+      "likeCount": 0,
+      "recommendCount": 0,
+      "recommendDownCount": 0,
+      "recommendUpCount": 0,
+      "replyCount": 0,
+      "reportCount": 0,
+      "scrapCount": 0,
+      "viewCount": 934,
+      "voteCount": 0
+    },
+    "recentCommentWriter": null,
+    "reservedFields": {
+      "reserved1": {},
+      "reserved2": {},
+      "reserved3": {},
+      "reserved4": {},
+      "serviceReserved": {}
+    },
+    "rootBoard": {
+      "board": {
+        "boardAlias": "l2update",
+        "boardConfigRef": "6391373586043d35401d880c",
+        "boardName": "업데이트",
+        "boardNameI18N": {},
+        "boardSdkUrlPattern": null,
+        "boardState": "published",
+        "boardType": "Notice",
+        "boardUrlPattern": "https://lineage2.plaync.com/board/{boardAlias}/view?articleId={articleId}",
+        "docMetaVersion": "0.0.2",
+        "hierarchy": {
+          "friend": null,
+          "parent": null,
+          "root": null,
+          "subTree": {
+            "treeId": null,
+            "treeRoot": null
+          }
+        },
+        "id": "6391373486043d35401d8728",
+        "language": "",
+        "meta": {
+          "version": "0.0.2"
+        },
+        "metaTags": [
+          "lobby",
+          "searchAllowed"
+        ],
+        "serviceReserved": {
+          "reserved1": {},
+          "reserved2": {},
+          "reserved3": {},
+          "reserved4": {},
+          "serviceReserved": {}
+        },
+        "snow": {
+          "boardId": 2,
+          "parentBoardId": 0,
+          "rootBoardId": 0
+        },
+        "weight": 0
+      },
+      "boardConfigs": {
+        "article": {
+          "auth": {
+            "read": {
+              "acl": [
+                "All"
+              ],
+              "level": {
+                "enabled": false,
+                "level": 0
+              }
+            },
+            "txns": [
+              "Read",
+              "Write",
+              "Delete",
+              "Modify"
+            ],
+            "write": {
+              "acl": [
+                "Admin"
+              ],
+              "level": {
+                "enabled": false,
+                "level": 0
+              }
+            }
+          },
+          "contentActions": [
+            "Scrap",
+            "Vote",
+            "Like",
+            "Recommend",
+            "Report"
+          ],
+          "enabled": true,
+          "sort": "TimeDesc",
+          "tempCount": 5,
+          "useHotRecommendedContent": false,
+          "useReply": true
+        },
+        "boardConfName": "업데이트-2-0",
+        "comment": {
+          "auth": {
+            "read": {
+              "acl": [
+                "All"
+              ],
+              "level": {
+                "enabled": false,
+                "level": 0
+              }
+            },
+            "txns": [
+              "Read",
+              "Write",
+              "Delete",
+              "Modify"
+            ],
+            "write": {
+              "acl": [
+                "All"
+              ],
+              "level": {
+                "enabled": false,
+                "level": 0
+              }
+            }
+          },
+          "contentActions": [
+            "Scrap",
+            "Vote",
+            "Like",
+            "Recommend",
+            "Report"
+          ],
+          "enabled": true,
+          "sort": "TimeDesc",
+          "tempCount": 5,
+          "useHotRecommendedContent": false,
+          "useReply": true
+        },
+        "description": "fromSnow3",
+        "docMetaVersion": "0.0.2",
+        "id": "6391373586043d35401d880c",
+        "meta": {
+          "version": "0.0.2"
+        },
+        "propertiesValue": null,
+        "rssEnabled": true,
+        "rssFeedSize": 0,
+        "search": "Public",
+        "top": {
+          "enabled": true,
+          "sort": "TimeDesc"
+        }
+      },
+      "boardDepth": 0,
+      "category": false,
+      "rootBoard": null,
+      "rootBoardConfigs": null,
+      "servicesConfigs": null,
+      "userPermissions": null
+    },
+    "rootBoardRef": "6391373486043d35401d8728",
+    "searchSummary": null,
+    "serviceRef": "638ed2ebb73f050c67d81732",
+    "snow": {
+      "contentId": 50045846
+    },
+    "statusCode": 1,
+    "summary": " ",
+    "thumbnailUrl": null,
+    "thumbnailUrlList": [],
+    "timestamps": {
+      "commentedAt": "1970-01-01T00:00:00.001Z",
+      "commentedEpoch": 0,
+      "localOffsetHours": 0,
+      "postDateTime": "2026-12-22 23:00:00.395",
+      "postedAt": "2026-12-22T23:00:00.395Z",
+      "postedEpoch": 1797980400,
+      "publishedAt": "2026-12-22T23:00:00.395Z",
+      "publishedDateTime": null,
+      "updateDateTime": "2026-12-22 23:00:23.822",
+      "updatedAt": "2026-12-22T23:00:23.822Z",
+      "updatedEpoch": 1797980423,
+      "version": "0.0.3"
+    },
+    "title": "[말하는섬] 12월 23일(수) 업데이트 안내",
+    "userReactionCodes": [],
+    "visibilityCode": 1,
+    "voteRef": null,
+    "writer": {
+      "admin": true,
+      "gameUser": {
+        "communityLevel": {
+          "level": 0,
+          "levelKey": null,
+          "rank": 0,
+          "score": 0
+        },
+        "gameCharacterId": "",
+        "gameCharacterName": "",
+        "gameCode": 0,
+        "gameGroupId": "",
+        "gameGroupMemberRank": "",
+        "gameServerId": "",
+        "gameUniqueGroupId": "",
+        "gameUserUid": ""
+      },
+      "loginUser": {
+        "admin": true,
+        "banned": false,
+        "name": "admin",
+        "serviceCode": "13",
+        "uid": "*****"
+      }
+    },
+    "zone": "ncs"
+  },
+  "source": "official NCSoft l2update list API",
+  "source_url": "https://lineage2.plaync.com/board/l2update/view?articleId=6b2b00f01252642c842dee61"
+}

@@ -1,0 +1,517 @@
+{
+  "article": {
+    "categoryBoard": {
+      "boardAlias": "l2update",
+      "boardConfigRef": "6391373586043d35401d880c",
+      "boardName": "업데이트",
+      "boardNameI18N": {},
+      "boardSdkUrlPattern": null,
+      "boardState": "published",
+      "boardType": "Notice",
+      "boardUrlPattern": "https://lineage2.plaync.com/board/{boardAlias}/view?articleId={articleId}",
+      "docMetaVersion": "0.0.2",
+      "hierarchy": {
+        "friend": null,
+        "parent": null,
+        "root": null,
+        "subTree": {
+          "treeId": null,
+          "treeRoot": null
+        }
+      },
+      "id": "6391373486043d35401d8728",
+      "language": "",
+      "meta": {
+        "version": "0.0.2"
+      },
+      "metaTags": [
+        "lobby",
+        "searchAllowed"
+      ],
+      "serviceReserved": {
+        "reserved1": {},
+        "reserved2": {},
+        "reserved3": {},
+        "reserved4": {},
+        "serviceReserved": {}
+      },
+      "snow": {
+        "boardId": 2,
+        "parentBoardId": 0,
+        "rootBoardId": 0
+      },
+      "weight": 0
+    },
+    "content": {
+      "attachments": {
+        "files": [],
+        "thumbnailUrl": ""
+      },
+      "boardRef": "6391373486043d35401d8728",
+      "content": "<div data-contents-type=\"text\"><strong>리니지2 고객님, 안녕하세요.</strong></div><div data-contents-type=\"text\"><br class=\"ProseMirror-trailingBreak\"></div><div data-contents-type=\"text\">리니지2를 사랑해주시는 고객님들께 감사의 말씀을 드리며,</div><div data-contents-type=\"text\">12월 23일(수) 업데이트 사항을 다음과 같이 안내해 드립니다.</div><div data-contents-type=\"text\"><br class=\"ProseMirror-trailingBreak\"></div><div data-contents-type=\"text\"><br class=\"ProseMirror-trailingBreak\"></div><div data-contents-type=\"text\"><span style=\"color: rgb(0, 112, 192);\"><strong>[클래스]</strong></span></div><div data-contents-type=\"text\">1. ‘드레드노트’ 클래스의 스킬을 조정하였습니다.</div><div class=\"tableWrapper\"><table class=\"first-row first-col no-vband docx_a4\"><colgroup><col><col></colgroup><tbody><tr><td style=\"padding: 4px 8px; background-color: black;\"><div data-contents-type=\"text\" style=\"text-align: center;\"><span style=\"color: white;\"><strong>스킬</strong></span></div></td><td style=\"padding: 4px 8px; background-color: black;\"><div data-contents-type=\"text\" style=\"text-align: center;\"><span style=\"color: white;\"><strong>변경 내용</strong></span></div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">워 크라이</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">이동속도 효과 추가<br>1레벨 +10<br>2레벨 +15<br>3레벨 이상 +20</div><div data-contents-type=\"text\" style=\"text-align: center;\"><br class=\"ProseMirror-trailingBreak\"></div><div data-contents-type=\"text\" style=\"text-align: center;\">습득 레벨 변경 <br>2레벨: 43 → 40<br>3레벨: 80 → 76<br>4레벨: 83 → 80</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">스피어 엑스퍼트</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">공격력 증가 효과 상향 <br>1레벨 500 → 1000<br>2레벨 800 → 1400<br>3레벨 1200 → 1800<br>4레벨 1600 → 2200<br>5레벨 2000 → 2500<br>이동속도 +10 효과 추가</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">레인포스 스피어</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">이동속도 +10 → +20</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">스플래시 어택</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">공격력, 방어력, 마법저항 증가 효과 상향</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">스윙 러시<br>스톰 러시</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">스킬 사용 거리 조건 삭제</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">라이징 템페스트</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">재사용 대기 시간 5초 → 3초</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">템페스트 피어스</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">기본, +1 인챈트 단계의 공격 횟수 1회 → 2회<br>재사용 대기 시간 5초 → 3초<br>스킬 위력 조정 (+3 인챈트 단계 제외)<br>+2 인챈트 단계의 방어 무시 15% → 17%</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">래피드 피어스</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">2레벨, 3레벨의 스킬 위력 상향</div></td></tr></tbody></table></div><div data-contents-type=\"text\"><br class=\"ProseMirror-trailingBreak\"></div><div data-contents-type=\"text\">2. ‘듀얼리스트’ 클래스의 스킬을 조정하였습니다.</div><div class=\"tableWrapper\"><table class=\"first-row first-col no-vband docx_a4\"><colgroup><col><col></colgroup><tbody><tr><td style=\"padding: 4px 8px; background-color: black;\"><div data-contents-type=\"text\" style=\"text-align: center;\"><span style=\"color: white;\"><strong>스킬</strong></span></div></td><td style=\"padding: 4px 8px; background-color: black;\"><div data-contents-type=\"text\" style=\"text-align: center;\"><span style=\"color: white;\"><strong>변경 내용</strong></span></div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">워 크라이</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">이동속도 효과 추가<br>1레벨 +10<br>2레벨 +15<br>3레벨 이상 +20</div><div data-contents-type=\"text\" style=\"text-align: center;\"><br class=\"ProseMirror-trailingBreak\"></div><div data-contents-type=\"text\" style=\"text-align: center;\">습득 레벨 변경 <br>2레벨: 43 → 40<br>3레벨: 80 → 76<br>4레벨: 83 → 80</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">블레이드 인게이지</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">공격력 증가 효과 2000 → 2500</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">블레이드 스피릿</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">공격력 증가 효과 상향<br>2레벨에 방어력, 마법저항 증가 효과 추가<br>인챈트 단계의 최대 HP 증가 효과 상향</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">블레이드 플레어</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">이동속도 +30 → +40</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">아크 블레이드 스트라이크</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">기본, +1 인챈트 단계의 공격 횟수 1회 → 2회<br>스킬 시전 후 경직 시간 삭제</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">블레이드 스트라이크</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">시전 시간 감소<br>유효거리 40 → 400</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">블레이드 슬래시</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">시전 시간 감소</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">블레이드 스톰</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">시전 시간 감소<br>유효거리 500 → 600</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">언브레이커블 씰</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">‘언브레이커블 블레이드’를 습득해도 삭제되지 않도록 변경</div></td></tr></tbody></table></div><div data-contents-type=\"text\"><br class=\"ProseMirror-trailingBreak\"></div><div data-contents-type=\"text\">3. ‘타이탄’ 클래스의 스킬을 조정하였습니다.</div><div class=\"tableWrapper\"><table class=\"first-row first-col no-vband docx_a4\"><colgroup><col><col></colgroup><tbody><tr><td style=\"padding: 4px 8px; background-color: black;\"><div data-contents-type=\"text\" style=\"text-align: center;\"><span style=\"color: white;\"><strong>스킬</strong></span></div></td><td style=\"padding: 4px 8px; background-color: black;\"><div data-contents-type=\"text\" style=\"text-align: center;\"><span style=\"color: white;\"><strong>변경 내용</strong></span></div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">레이지</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">단검 내성 감소 효과 삭제</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">기간틱 웨폰</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">단검 내성 감소 효과 삭제<br>공격력 증가 효과 추가<br>1레벨 +300<br>2레벨 +600<br>3레벨 +1000<br>데몰리션 임팩트/포뮬러 오브 데몰리션 스킬의 추가 타격 확률이 20% 되는 형태에서 공격 횟수 증가 형태로 변경<br>양손검 장비 시 사정거리 증가되도록 변경<br>마정석 소모량 6/8/10개 → 60개</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">아머 크러쉬</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">유효거리 40 → 200<br>시전 시간 감소<br>재사용 대기 시간 20초 → 10초<br>재사용 대기 시간 고정 조건 삭제<br>‘기간틱 크러쉬’를 습득해도 삭제되지 않으며, <br>습득 시 ‘파워 크러쉬’가 삭제되도록 변경</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">파워 크러쉬</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">사정거리 40 → 100</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">폴 다운</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">사정거리 40 → 200<br>시전 시간 감소</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">오버 더 바디</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">공격력 +500, 방어력 +300 효과 추가<br>공격속도 +15% → +5%<br>이동속도 +20% → +20<br>지속 시간 60초 → 20분<br>재사용 대기 시간 15분 → 10초<br>마정석 소모량 2개 → 80개<br>‘챔피언 오브 타이탄’을 습득해도 삭제되지 않도록 변경</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">풀 스윙</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">공격 범위 250 → 300<br>스킬 시전 후 딜레이 삭제<br>‘기간틱 스윙’을 습득해도 삭제되지 않도록 변경</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">기간틱 스윙</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">시전 시간 감소</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">디스트로이 샤우트</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">공격 범위 200 → 300</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">페이탈 스트라이크</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">타이탄 클래스가 해당 스킬 습득 시<br>파워 스트라이크, 아이언 펀치 스킬 삭제하도록 변경</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">데몰리션 임팩트</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">재사용 대기 시간 1초 → 0.5초<br>사용 가능 무기를 검/둔기/창으로 변경<br>해당 스킬 습득 시 <br>파워 스트라이크, 아이언 펀치, 페이탈 스트라이크 스킬이 삭제되도록 변경</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">포뮬러 오브 데몰리션</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">재사용 대기 시간 1초 → 0.5초<br>사용 가능 무기를 검/둔기/창으로 변경<br>+2, +3 인챈트 단계의 방어 무시 상향 및 공격 횟수 조정<br>해당 스킬 습득 시 <br>파워 스트라이크, 아이언 펀치, 페이탈 스트라이크, 데몰리션 임팩트 스킬이 삭제되도록 변경</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">기간틱 크러쉬</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">기본 단계 및 +2, +3 인챈트 단계의 방어 무시 상향<br>마정석 소모량 감소<br>+2, +3 인챈트 단계의 사정거리 증가 효과 삭제</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">하이퍼 러시</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">양손검 장착 조건 삭제</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">타이탄 스피릿</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">기본 단계와 인챈트 단계의 공격력 증가 효과 +500 상향<br>이동속도 +10 효과 추가</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">바이탈리티 밸런스: 타이탄</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">현재 HP 비율이 아닌 최대 HP 구간에 따라 효과가 누적 적용되도록 변경<br>공격력 증가 효과 추가 <br>1레벨 +1,000<br>2레벨 +1,500)<br>트루 터프니스 발동 조건이 삭제되고<br>기본 효과로 최대 HP +2000, 방어력/마법저항 +1500<br>효과가 상시 적용되도록 변경</div></td></tr></tbody></table></div><div data-contents-type=\"text\"><br class=\"ProseMirror-trailingBreak\"></div><div data-contents-type=\"text\">4. ‘그랜드 카바타리’ 클래스의 스킬을 조정하였습니다.</div><div class=\"tableWrapper\"><table class=\"first-row first-col no-vband docx_a4\"><colgroup><col><col></colgroup><tbody><tr><td style=\"padding: 4px 8px; background-color: black;\"><div data-contents-type=\"text\" style=\"text-align: center;\"><span style=\"color: white;\"><strong>스킬</strong></span></div></td><td style=\"padding: 4px 8px; background-color: black;\"><div data-contents-type=\"text\" style=\"text-align: center;\"><span style=\"color: white;\"><strong>변경 내용</strong></span></div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">워 로어<br>워 로어: 마스터</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">지속 시간 1분 → 2분<br>방어 무시 10% → 15%<br>PVP 효과의 HP/MP 감소가 100% 확률로 적용되도록 변경</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">바이탈리티 밸런스: 카바타리</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">‘플레임스 포티튜드: 2단계’에 <br>물리 스킬 재사용 대기 시간 -10% 효과 추가</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">카바타리 스피릿</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">공격력 증가 효과 상향 (+3 인챈트 단계 제외)</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">허리케인 레인포스</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">패시브 스킬에서 버프 스킬로 변경 <br>지속 시간 20분<br>재사용 대기 시간 10초<br>마정석 60개 소모<br>공격력 +1,000 효과 추가<br>물리 스킬 크리티컬 확률 +15% → +20%</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">허리케인 어썰트</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">모든 레벨에서 유효거리 120 → 200</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">포스 블래스터</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">시전 시간 감소</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">포스 스톰</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">시전 시간 감소<br>유효거리 500 → 600</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">펀치 오브 둠<br>아이언 피스트</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">유효거리 40 → 200<br>시전 시간 감소</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">포스 버스터</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">유효거리 40 → 200<br>시전 시간 감소</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">폴 다운</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">유효거리 40 → 200<br>시전 시간 감소</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">토템 스피릿 바이손</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">물리 스킬 크리티컬 확률 증가 효과의 적용 방식을 %로 변경</div></td></tr></tbody></table></div><div data-contents-type=\"text\"><br class=\"ProseMirror-trailingBreak\"></div><div data-contents-type=\"text\">5. ‘뱅가드’ 클래스의 스킬을 조정하였습니다.</div><div class=\"tableWrapper\"><table class=\"first-row first-col no-vband docx_a4\"><colgroup><col><col></colgroup><tbody><tr><td style=\"padding: 4px 8px; background-color: black;\"><div data-contents-type=\"text\" style=\"text-align: center;\"><span style=\"color: white;\"><strong>스킬</strong></span></div></td><td style=\"padding: 4px 8px; background-color: black;\"><div data-contents-type=\"text\" style=\"text-align: center;\"><span style=\"color: white;\"><strong>변경 내용</strong></span></div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">비스트 하모니<br>어웨이큰 다크니스</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">이동속도 +15 효과 추가</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">폴암 포커스 어택</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">창 무기 장비 시 스킬 이펙트 개선</div></td></tr></tbody></table></div><div data-contents-type=\"text\"><br class=\"ProseMirror-trailingBreak\"></div><div data-contents-type=\"text\">6. ‘마에스트로’ 클래스의 스킬을 조정하였습니다.</div><div class=\"tableWrapper\"><table class=\"first-row first-col no-vband docx_a4\"><colgroup><col><col></colgroup><tbody><tr><td style=\"padding: 4px 8px; background-color: black;\"><div data-contents-type=\"text\" style=\"text-align: center;\"><span style=\"color: white;\"><strong>스킬</strong></span></div></td><td style=\"padding: 4px 8px; background-color: black;\"><div data-contents-type=\"text\" style=\"text-align: center;\"><span style=\"color: white;\"><strong>변경 내용</strong></span></div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">바이탈 게인</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">이동속도 효과 추가 (기본 +10, +1 인챈트 +13, +2 인챈트 +16, +3 인챈트 +20)</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">템퍼드 스틸</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">공격력 증가 효과 상향 (1레벨 500 → 800, 2레벨 1,000 → 1,200)<br>‘트윈 해머’가 ‘플라잉 해머’로 강화되는 효과 추가</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">플라잉 해머</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">'템퍼드 스틸' 사용 시 '트윈 해머'에서 강화되도록 변경</div><div data-contents-type=\"text\" style=\"text-align: center;\">마정석 소모량 삭제</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">트윈 해머</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">신규 스킬 추가 (‘템퍼드 스틸’ 미습득 시 기존 ‘플라잉 해머’가 ‘트윈 해머’로 변경)<br>최대 공격 대상 3명, 공격 횟수 1회, 마정석 소모 없음</div></td></tr></tbody></table></div><div data-contents-type=\"text\"><br class=\"ProseMirror-trailingBreak\"></div><div data-contents-type=\"text\">7. ‘포츈 시커’ 클래스의 스킬을 조정하였습니다.</div><div class=\"tableWrapper\"><table class=\"first-row first-col no-vband docx_a4\"><colgroup><col><col></colgroup><tbody><tr><td style=\"padding: 4px 8px; background-color: black;\"><div data-contents-type=\"text\" style=\"text-align: center;\"><span style=\"color: white;\"><strong>스킬</strong></span></div></td><td style=\"padding: 4px 8px; background-color: black;\"><div data-contents-type=\"text\" style=\"text-align: center;\"><span style=\"color: white;\"><strong>변경 내용</strong></span></div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">바이탈 게인</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">이동속도 효과 추가 (기본 +10, +1 인챈트 +13, +2 인챈트 +16, +3 인챈트 +20)</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">포츈 드림</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">공격력 증가 효과 상향 (기본 300 → 800, +1 인챈트 500 → 1,000)<br>마법저항 +350 효과 추가</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">블레스 포츈</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">이동속도 +5 효과 추가</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">포츈 레인포스</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">이동속도 효과 추가 (1레벨 +10, 2레벨 +15)</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">포츈 스핀</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">11레벨 이상의 마정석 소모량 삭제<br>11레벨 이상의 최대 공격 대상 5명 → 3명</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">포츈 스핀: 레인포스</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">11레벨 이상의 마정석 소모량 삭제<br>확률적으로 추가 타격이 발생하는 효과 추가</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">콜렉팅 마스터리</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">공격력 증가 효과 추가 (1레벨 +100, 2레벨 +200)</div></td></tr></tbody></table></div><div data-contents-type=\"text\"><br class=\"ProseMirror-trailingBreak\"></div><div data-contents-type=\"text\">8. ‘바르카스’ 클래스의 스킬을 조정하였습니다.</div><div class=\"tableWrapper\"><table class=\"first-row first-col no-vband docx_a4\"><colgroup><col><col></colgroup><tbody><tr><td style=\"padding: 4px 8px; background-color: black;\"><div data-contents-type=\"text\" style=\"text-align: center;\"><span style=\"color: white;\"><strong>스킬</strong></span></div></td><td style=\"padding: 4px 8px; background-color: black;\"><div data-contents-type=\"text\" style=\"text-align: center;\"><span style=\"color: white;\"><strong>변경 내용</strong></span></div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">어웨이큰 포텐셜</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">WP 회복량 하향</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">새비지 인스팅트</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">WP 추가 획득 효과 추가</div></td></tr></tbody></table></div><div data-contents-type=\"text\">- ‘새비지 인스팅트’를 습득하지 않은 캐릭터는 WP 획득량이 기존보다 감소합니다.</div><div data-contents-type=\"text\"><br class=\"ProseMirror-trailingBreak\"></div><div data-contents-type=\"text\">9. 상위 스킬 습득으로 삭제되었던 스킬 중 이번 업데이트로 함께 보유할 수 있게 된 스킬은 다시 습득할 수 있습니다.</div><div data-contents-type=\"text\">- 다시 습득할 때의 비용은 기존 습득 비용과 동일하며, 이전에 스킬 습득에 사용한 재화는 환급되지 않습니다.</div><div data-contents-type=\"text\"><br class=\"ProseMirror-trailingBreak\"></div><div data-contents-type=\"text\"><br class=\"ProseMirror-trailingBreak\"></div><div data-contents-type=\"text\"><span style=\"color: rgb(0, 112, 192);\"><strong>[베일마르 요새전]</strong></span></div><div data-contents-type=\"text\">1. ‘베일마르 요새전’에 등장하는 아래의 몬스터의 HP와 경험치 및 SP를 상향 조정하고, 출현 간격을 단축하였습니다.</div><div class=\"tableWrapper\"><table class=\"first-row first-col no-vband\"><colgroup><col><col></colgroup><tbody><tr><td colspan=\"2\" style=\"padding: 4px 8px; background-color: black;\"><div data-contents-type=\"text\" style=\"text-align: center;\"><span style=\"color: white;\"><strong>대상 몬스터</strong></span></div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">병사</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">십인대장</div></td></tr></tbody></table></div><div data-contents-type=\"text\"><br class=\"ProseMirror-trailingBreak\"></div><div data-contents-type=\"text\"><br class=\"ProseMirror-trailingBreak\"></div><div data-contents-type=\"text\"><span style=\"color: rgb(0, 112, 192);\"><strong>[보스 토벌전]</strong></span></div><div data-contents-type=\"text\">1. ‘보스 토벌전’ 필드에 등장하는 아래의 몬스터의 HP와 경험치 및 SP를 상향 조정하였습니다.</div><div class=\"tableWrapper\"><table class=\"first-row first-col no-vband\"><colgroup><col><col><col></colgroup><tbody><tr><td colspan=\"3\" style=\"padding: 4px 8px; background-color: black;\"><div data-contents-type=\"text\" style=\"text-align: center;\"><span style=\"color: white;\"><strong>대상 몬스터</strong></span></div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">다크 리퍼</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">다크 워리어</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">다크 나이트</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">다크 스켈레톤</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">딕 스콜피온</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\"><br class=\"ProseMirror-trailingBreak\"></div></td></tr></tbody></table></div><div data-contents-type=\"text\"><br class=\"ProseMirror-trailingBreak\"></div><div data-contents-type=\"text\"><br class=\"ProseMirror-trailingBreak\"></div><div data-contents-type=\"text\"><span style=\"color: rgb(0, 112, 192);\"><strong>[몬스터 침공]</strong></span></div><div data-contents-type=\"text\">1. ‘용의 계곡 서부’, ‘도마뱀 초원’의 몬스터 침공 1~3단계에 등장하는 아래의 몬스터의 HP와 경험치 및 SP를 상향 조정하였습니다.</div><div class=\"tableWrapper\"><table class=\"first-row first-col no-vband\"><colgroup><col><col><col></colgroup><tbody><tr><td colspan=\"3\" style=\"padding: 4px 8px; background-color: black;\"><div data-contents-type=\"text\" style=\"text-align: center;\"><span style=\"color: white;\"><strong>대상 몬스터</strong></span></div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">잔혹한 스파토이</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">잔혹한 데스 블레이드</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">잔혹한 데스 나이트</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">흉폭한 탄타 리자드맨</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">흉폭한 탄타 리자드맨 전사</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">흉폭한 탄타 리자드맨 샤먼</div></td></tr></tbody></table></div><div data-contents-type=\"text\"><br class=\"ProseMirror-trailingBreak\"></div><div data-contents-type=\"text\"><br class=\"ProseMirror-trailingBreak\"></div><div data-contents-type=\"text\"><span style=\"color: rgb(0, 112, 192);\"><strong>[이벤트 - 출석 체크]</strong></span></div><div data-contents-type=\"text\">1. 2027년 1월 20일(수) 정기 점검까지 4주간 출석 체크 이벤트를 진행합니다.</div><div class=\"tableWrapper\"><table class=\"first-row first-col no-vband docx_a4\"><colgroup><col><col><col></colgroup><tbody><tr><td style=\"padding: 4px 8px; background-color: black;\"><div data-contents-type=\"text\" style=\"text-align: center;\"><span style=\"color: white;\"><strong>일자</strong></span></div></td><td style=\"padding: 4px 8px; background-color: black;\"><div data-contents-type=\"text\" style=\"text-align: center;\"><span style=\"color: white;\"><strong>보상 아이템</strong></span></div></td><td style=\"padding: 4px 8px; background-color: black;\"><div data-contents-type=\"text\" style=\"text-align: center;\"><span style=\"color: white;\"><strong>수량</strong></span></div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">1일</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">성장 지원 팩 : Basic(기간제) [각인]</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">1</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">2일</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">소모품 상자 : Basic(기간제) [각인]</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">1</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">3일</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">메리크리스마스 선물 상자 : Basic(기간제) [각인]</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">1</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">4일</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">전투 지원 팩 : Basic(기간제) [각인]</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">1</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">5일</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">MP 회복 주문서(기간제) [각인]</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">30</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">6일</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">소모품 상자 : Basic(기간제) [각인]</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">1</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">7일</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">강화 주문서 선택권(기간제) [각인]</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">2</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">8일</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">성장의 룬 조각 [각인]</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">10</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">9일</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">소모품 상자 : Basic(기간제) [각인]</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">1</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">10일</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">2027 해피뉴이어 상자 : Basic(기간제) [각인]</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">1</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">11일</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">전투 지원 팩 : Basic(기간제) [각인]</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">1</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">12일</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">MP 회복 주문서(기간제) [각인]</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">30</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">13일</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">소모품 상자 : Basic(기간제) [각인]</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">1</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">14일</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">강화 주문서 선택권(기간제) [각인]</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">2</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">15일</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">성장의 룬 조각 [각인]</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">10</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">16일</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">소모품 상자 : Basic(기간제) [각인]</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">1</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">17일</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">MP 회복 주문서(기간제) [각인]</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">30</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">18일</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">전투 지원 팩 : Basic(기간제) [각인]</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">1</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">19일</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">MP 회복 주문서(기간제) [각인]</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">30</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">20일</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">소모품 상자 : Basic(기간제) [각인]</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">1</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">21일</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">아덴 연구 일지(기간제) [각인]</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">1</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">22일</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">성장의 룬 조각 [각인]</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">10</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">23일</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">소모품 상자 : Basic(기간제) [각인]</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">1</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">24일</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">MP 회복 주문서(기간제) [각인]</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">30</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">25일</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">전투 지원 팩 : Basic(기간제) [각인]</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">1</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">26일</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">MP 회복 주문서(기간제) [각인]</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">30</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">27일</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">소모품 상자 : Basic(기간제) [각인]</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">1</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">28일</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">아덴 연구 일지(기간제) [각인]</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">2</div></td></tr></tbody></table></div><div data-contents-type=\"text\">- ‘메리크리스마스 선물 상자 : Basic(기간제) [각인]’ 아이템을 사용하면 다음 목록의 아이템을 확정 획득할 수 있습니다.</div><div class=\"tableWrapper\"><table class=\"first-row first-col no-vband docx_a4\"><colgroup><col></colgroup><tbody><tr><td style=\"padding: 4px 8px; background-color: black;\"><div data-contents-type=\"text\" style=\"text-align: center;\"><span style=\"color: white;\"><strong>확정 획득 아이템</strong></span></div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">MP 회복 주문서(기간제) [각인] 30개</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">갑옷 강화 주문서 - D그레이드(기간제) [각인] 3개</div></td></tr></tbody></table></div><div data-contents-type=\"text\">- ‘2027 해피뉴이어 상자 : Basic(기간제) [각인]’ 아이템을 사용하면 다음 목록의 아이템을 확정 획득할 수 있습니다.</div><div class=\"tableWrapper\"><table class=\"first-row first-col no-vband docx_a4\"><colgroup><col></colgroup><tbody><tr><td style=\"padding: 4px 8px; background-color: black;\"><div data-contents-type=\"text\" style=\"text-align: center;\"><span style=\"color: white;\"><strong>확정 획득 아이템</strong></span></div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">MP 회복 주문서(기간제) [각인] 30개</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">마정석 [각인] 2,027개</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">무기 강화 주문서 - D그레이드(기간제) [각인] 3개</div></td></tr></tbody></table></div><div data-contents-type=\"text\">- ‘전투 지원 팩 : Basic(기간제) [각인]’ 아이템을 사용하면 다음 목록의 아이템을 확정 획득할 수 있습니다.</div><div class=\"tableWrapper\"><table class=\"first-row first-col no-vband docx_a4\"><colgroup><col></colgroup><tbody><tr><td style=\"padding: 4px 8px; background-color: black;\"><div data-contents-type=\"text\" style=\"text-align: center;\"><span style=\"color: white;\"><strong>확정 획득 아이템</strong></span></div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">공격력 강화 주문서(기간제) [각인] 30개</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">방어력 강화 주문서(기간제) [각인] 30개</div></td></tr></tbody></table></div><div data-contents-type=\"text\">- 출석 체크에서 획득한 기간제 아이템과 버프 스킬은 2027년 1월 20일(수) 정기 점검에 일괄 삭제됩니다.</div><div data-contents-type=\"text\"><br class=\"ProseMirror-trailingBreak\"></div><div data-contents-type=\"text\"><br class=\"ProseMirror-trailingBreak\"></div><div data-contents-type=\"text\"><span style=\"color: rgb(0, 112, 192);\"><strong>[L2 스토어]</strong></span></div><div data-contents-type=\"text\">1. L2 스토어에 신규 상품을 추가하였습니다.</div><div class=\"tableWrapper\"><table class=\"first-row first-col no-vband docx_a4\"><colgroup><col><col><col><col><col></colgroup><tbody><tr><td style=\"padding: 4px 8px; background-color: black;\"><div data-contents-type=\"text\" style=\"text-align: center;\"><span style=\"color: white;\"><strong>상품명</strong></span></div></td><td style=\"padding: 4px 8px; background-color: black;\"><div data-contents-type=\"text\" style=\"text-align: center;\"><span style=\"color: white;\"><strong>구분</strong></span></div></td><td style=\"padding: 4px 8px; background-color: black;\"><div data-contents-type=\"text\" style=\"text-align: center;\"><span style=\"color: white;\"><strong>판매 기간</strong></span></div></td><td style=\"padding: 4px 8px; background-color: black;\"><div data-contents-type=\"text\" style=\"text-align: center;\"><span style=\"color: white;\"><strong>비용</strong></span></div></td><td style=\"padding: 4px 8px; background-color: black;\"><div data-contents-type=\"text\" style=\"text-align: center;\"><span style=\"color: white;\"><strong>구매 제한</strong></span></div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">연말 스페셜 리워드 큐브 - 7회(기간제)</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">이벤트</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">12/23~12/30</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">아데나 100개</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">계정당 1개</div></td></tr></tbody></table></div><div data-contents-type=\"text\">- ‘연말 스페셜 리워드 큐브 - 7회(기간제) [각인]’ 아이템은 최대 7회까지 사용할 수 있으며, 사용할 때마다 ‘연말 선물 상자(기간제) [각인]’ 1개를 획득할 수 있습니다.</div><div data-contents-type=\"text\">- 큐브를 3회째 사용하면 ‘연말 피날레 선물 상자(기간제) [각인]’ 1개를 획득할 수 있습니다.</div><div data-contents-type=\"text\">- ‘연말 선물 상자(기간제) [각인]’ 아이템을 사용하면 다음 목록의 아이템을 확정 획득할 수 있습니다.</div><div class=\"tableWrapper\"><table class=\"first-row first-col no-vband docx_a4\"><colgroup><col></colgroup><tbody><tr><td style=\"padding: 4px 8px; background-color: black;\"><div data-contents-type=\"text\" style=\"text-align: center;\"><span style=\"color: white;\"><strong>확정 획득 아이템</strong></span></div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">정령탄 교환권(기간제) [각인] 50개</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">마정석 [각인] 500개</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">공격력 강화 주문서(기간제) [각인] 5개</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">방어력 강화 주문서(기간제) [각인] 5개</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">프레야의 축복 주문서(기간제) [각인] 10개</div></td></tr></tbody></table></div><div data-contents-type=\"text\">- ‘연말 피날레 선물 상자(기간제) [각인]’ 아이템을 사용하면 다음 목록의 아이템을 확정 획득할 수 있습니다.</div><div class=\"tableWrapper\"><table class=\"first-row first-col no-vband docx_a4\"><colgroup><col></colgroup><tbody><tr><td style=\"padding: 4px 8px; background-color: black;\"><div data-contents-type=\"text\" style=\"text-align: center;\"><span style=\"color: white;\"><strong>확정 획득 아이템</strong></span></div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">크리스마스 변신 주문서(기간제) [각인] 25개</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">프레야의 축복 주문서(기간제) [각인] 25개</div></td></tr></tbody></table></div><div data-contents-type=\"text\">- 큐브와 상자, 상자에서 획득한 기간제 아이템은 2026년 12월 30일(수) 정기 점검에 일괄 삭제됩니다.</div><div data-contents-type=\"text\"><br class=\"ProseMirror-trailingBreak\"></div><div data-contents-type=\"text\"><br class=\"ProseMirror-trailingBreak\"></div><div data-contents-type=\"text\"><span style=\"color: rgb(0, 112, 192);\"><strong>[특수 제작]</strong></span></div><div data-contents-type=\"text\">1. 2027년 1월 6일(수) 정기 점검까지 제작할 수 있는 상품을 추가하였습니다.</div><div class=\"tableWrapper\"><table class=\"first-row first-col no-vband docx_a4\"><colgroup><col><col><col><col></colgroup><tbody><tr><td style=\"padding: 4px 8px; background-color: black;\"><div data-contents-type=\"text\" style=\"text-align: center;\"><span style=\"color: white;\"><strong>상품명</strong></span></div></td><td style=\"padding: 4px 8px; background-color: black;\"><div data-contents-type=\"text\" style=\"text-align: center;\"><span style=\"color: white;\"><strong>제작 아이템</strong></span></div></td><td style=\"padding: 4px 8px; background-color: black;\"><div data-contents-type=\"text\" style=\"text-align: center;\"><span style=\"color: white;\"><strong>제작 비용</strong></span></div></td><td style=\"padding: 4px 8px; background-color: black;\"><div data-contents-type=\"text\" style=\"text-align: center;\"><span style=\"color: white;\"><strong>제작 제한</strong></span></div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">중급 HP 물약(기간제)</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">중급 HP 물약(기간제) [각인] 40개</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">아데나 10,000개, 금속 주괴, 목재, 연마제, 금속판, 가죽, 천 중 1종 1개</div><div data-contents-type=\"text\" style=\"text-align: center;\">또는 엘코인 4개 (대체 가능)</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">계정당 1일 50회</div></td></tr></tbody></table></div><div data-contents-type=\"text\">- ‘중급 HP 물약(기간제) [각인]’ 아이템은 2027년 1월 6일(수) 정기 점검에 일괄 삭제됩니다.</div><div data-contents-type=\"text\"><br class=\"ProseMirror-trailingBreak\"></div><div data-contents-type=\"text\"><br class=\"ProseMirror-trailingBreak\"></div><div data-contents-type=\"text\"><span style=\"color: rgb(0, 112, 192);\"><strong>[특수 제작 - 레시피]</strong></span></div><div data-contents-type=\"text\">1. 레시피 제작 비용으로 ‘마에스트로의 인장 [각인]’을 사용할 수 있도록 추가하였습니다.</div><div class=\"tableWrapper\"><table class=\"first-row first-col no-vband docx_a4\"><colgroup><col><col><col></colgroup><tbody><tr><td style=\"padding: 4px 8px; background-color: black;\"><div data-contents-type=\"text\" style=\"text-align: center;\"><span style=\"color: white;\"><strong>상품명</strong></span></div></td><td style=\"padding: 4px 8px; background-color: black;\"><div data-contents-type=\"text\" style=\"text-align: center;\"><span style=\"color: white;\"><strong>기존 제작 비용</strong></span></div></td><td style=\"padding: 4px 8px; background-color: black;\"><div data-contents-type=\"text\" style=\"text-align: center;\"><span style=\"color: white;\"><strong>추가된 대체 제작 비용</strong></span></div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">레시피: 마프르의 주문서</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">금속 주괴, 목재, 연마제, 금속판, 가죽, 천 중 1종 2,000개</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">마에스트로의 인장 [각인] 2개</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">레시피: 생명의 비약</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">금속 주괴, 목재, 연마제, 금속판, 가죽, 천 중 1종 3,000개</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">마에스트로의 인장 [각인] 3개</div></td></tr><tr><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">레시피: 장인의 버서커 주문서</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">금속 주괴, 목재, 연마제, 금속판, 가죽, 천 중 1종 4,000개</div></td><td style=\"padding: 4px 8px;\"><div data-contents-type=\"text\" style=\"text-align: center;\">마에스트로의 인장 [각인] 4개</div></td></tr></tbody></table></div><div data-contents-type=\"text\">- 기존 재료와 ‘마에스트로의 인장 [각인]’ 중 1종을 선택하여 제작할 수 있으며, 함께 소모되는 아데나는 기존과 동일합니다.</div><div data-contents-type=\"text\"><br class=\"ProseMirror-trailingBreak\"></div><div data-contents-type=\"text\"><br class=\"ProseMirror-trailingBreak\"></div><div data-contents-type=\"text\"><span style=\"color: rgb(0, 112, 192);\"><strong>[그 외 변경사항]</strong></span></div><div data-contents-type=\"text\">1. ‘상아탑 분화구’ 사냥터에서 몬스터가 비정상적인 위치에 등장하는 문제를 수정하였습니다.</div><div data-contents-type=\"text\"><br class=\"ProseMirror-trailingBreak\"></div><div data-contents-type=\"text\">2. ‘오만의 탑’, ‘상아탑 분화구’ 사냥터 입장 지역에서 성향치를 회복할 수 없도록 변경하였습니다.</div><div data-contents-type=\"text\"><br class=\"ProseMirror-trailingBreak\"></div><div data-contents-type=\"text\">3. 3차 전직 이후 일부 전직 퀘스트를 진행할 수 없는 문제를 수정하였습니다.</div><div data-contents-type=\"text\"><br class=\"ProseMirror-trailingBreak\"></div><div data-contents-type=\"text\">4. ‘혈맹 투기장’에서 가짜 아바카를 공략한 경우 보스 몬스터에게 무적 효과가 적용되지 않는 문제를 수정하였습니다.</div><div data-contents-type=\"text\"><br class=\"ProseMirror-trailingBreak\"></div><div data-contents-type=\"text\">5. 간혹 지도 창이 이동하지 않는 문제를 수정하였습니다.</div><div data-contents-type=\"text\"><br class=\"ProseMirror-trailingBreak\"></div><div data-contents-type=\"text\">6. 엘레멘탈 마스터 클래스의 '엘레멘탈 디펜스' 스킬이 스피릿 클래스의 '얼터미트 디스펠' 스킬에 해제되지 않는 문제를 수정하였습니다.</div><div data-contents-type=\"text\"><br class=\"ProseMirror-trailingBreak\"></div><div data-contents-type=\"text\">7. 그랜드 카바타리 클래스의 '파이널 시크릿: 카바타리' 스킬 인챈트 단계의 버프 보호 관련 설정이 잘못 설정되어 있던 부분을 수정하였습니다.</div><div data-contents-type=\"text\"><br class=\"ProseMirror-trailingBreak\"></div><div data-contents-type=\"text\"><br class=\"ProseMirror-trailingBreak\"></div><div data-contents-type=\"text\">고객 여러분께서는 위 내용을 확인하시어 원활하게 게임 진행하시길 바랍니다.</div><div data-contents-type=\"text\">고맙습니다.</div><div data-contents-type=\"text\"><br class=\"ProseMirror-trailingBreak\"></div><div data-contents-type=\"text\"><a href=\"https://lounge.ncpurple.com/\"><div class=\"fr-image\" contenteditable=\"false\" data-contents-json=\"{&quot;src&quot;:&quot;https://assets.playnccdn.com/static-conti/1698872407960.jpeg&quot;,&quot;width&quot;:null,&quot;height&quot;:null}\" data-contents-type=\"image\"><div class=\"fe-image-inner\"><img src=\"https://assets.playnccdn.com/static-conti/1698872407960.jpeg\" alt=\"Purple_Lounge_FooterBanner_02_attract_KR.jpg\"></div></div></a></div><div data-contents-type=\"text\"><br class=\"ProseMirror-trailingBreak\"></div>",
+      "contentSize": 57625,
+      "deleteReasonCode": 0,
+      "deleteReasonComment": null,
+      "docMetaVersion": "0.0.3",
+      "id": "6b2b00f01252642c842dee5f",
+      "ip": "0.0.0.0",
+      "meta": {
+        "version": "0.0.3"
+      },
+      "serviceReserved": {
+        "reserved1": {},
+        "reserved2": {},
+        "reserved3": {},
+        "reserved4": {},
+        "serviceReserved": {}
+      },
+      "tags": [],
+      "userAgent": null,
+      "userPlatform": null,
+      "zone": "ncs"
+    },
+    "contentMeta": {
+      "boardRef": "6391373486043d35401d8728",
+      "categoryBoard": {
+        "boardAlias": "l2update",
+        "boardConfigRef": "6391373586043d35401d880c",
+        "boardName": "업데이트",
+        "boardNameI18N": {},
+        "boardSdkUrlPattern": null,
+        "boardState": "published",
+        "boardType": "Notice",
+        "boardUrlPattern": "https://lineage2.plaync.com/board/{boardAlias}/view?articleId={articleId}",
+        "docMetaVersion": "0.0.2",
+        "hierarchy": {
+          "friend": null,
+          "parent": null,
+          "root": null,
+          "subTree": {
+            "treeId": null,
+            "treeRoot": null
+          }
+        },
+        "id": "6391373486043d35401d8728",
+        "language": "",
+        "meta": {
+          "version": "0.0.2"
+        },
+        "metaTags": [
+          "lobby",
+          "searchAllowed"
+        ],
+        "serviceReserved": {
+          "reserved1": {},
+          "reserved2": {},
+          "reserved3": {},
+          "reserved4": {},
+          "serviceReserved": {}
+        },
+        "snow": {
+          "boardId": 2,
+          "parentBoardId": 0,
+          "rootBoardId": 0
+        },
+        "weight": 0
+      },
+      "contentTypeCode": 1,
+      "docMetaVersion": "0.0.3",
+      "emoticonUrl": "https://vod.plaync.com/lineage2/board/lineage2_admin.png",
+      "groupId": "",
+      "hasAttachments": false,
+      "hierarchy": {
+        "parent": "",
+        "reactionParent": "",
+        "root": ""
+      },
+      "id": "6b2b00f01252642c842dee5f",
+      "idNumberHierarchy": {
+        "parent": "",
+        "reactionParent": "",
+        "root": ""
+      },
+      "largeSummary": null,
+      "meta": {
+        "version": "0.0.3"
+      },
+      "metaTags": [
+        "NoticeFeedbackSurvey",
+        "HideVoteCount",
+        "ArticleTemplate",
+        "CommentUiOff"
+      ],
+      "reactions": {
+        "commentCount": 0,
+        "dislikeCount": 0,
+        "likeCount": 0,
+        "recommendCount": 0,
+        "recommendDownCount": 0,
+        "recommendUpCount": 0,
+        "replyCount": 0,
+        "reportCount": 0,
+        "scrapCount": 0,
+        "viewCount": 934,
+        "voteCount": 0
+      },
+      "recentCommentWriter": null,
+      "reservedFields": null,
+      "rootBoard": null,
+      "rootBoardRef": "6391373486043d35401d8728",
+      "searchSummary": null,
+      "serviceRef": "638ed2ebb73f050c67d81732",
+      "snow": {
+        "contentId": 50045845
+      },
+      "statusCode": 1,
+      "summary": " ",
+      "thumbnailUrl": null,
+      "thumbnailUrlList": [],
+      "timestamps": {
+        "commentedAt": "1970-01-01T00:00:00.001Z",
+        "commentedEpoch": 0,
+        "localOffsetHours": 0,
+        "postDateTime": "2026-12-22 23:00:00.395",
+        "postedAt": "2026-12-22T23:00:00.395Z",
+        "postedEpoch": 1797980400,
+        "publishedAt": "2026-12-22T23:00:00.395Z",
+        "publishedDateTime": null,
+        "updateDateTime": "2026-12-22 23:00:18.725",
+        "updatedAt": "2026-12-22T23:00:18.725Z",
+        "updatedEpoch": 1797980418,
+        "version": "0.0.3"
+      },
+      "title": "[BASIC] 12월 23일(수) 업데이트 안내",
+      "userReactionCodes": [],
+      "visibilityCode": 1,
+      "voteRef": null,
+      "writer": {
+        "admin": true,
+        "gameUser": {
+          "communityLevel": {
+            "level": 0,
+            "levelKey": null,
+            "rank": 0,
+            "score": 0
+          },
+          "gameCharacterId": "",
+          "gameCharacterName": "",
+          "gameCode": 0,
+          "gameGroupId": "",
+          "gameGroupMemberRank": "",
+          "gameServerId": "",
+          "gameUniqueGroupId": "",
+          "gameUserUid": ""
+        },
+        "loginUser": {
+          "admin": true,
+          "banned": false,
+          "name": "admin",
+          "serviceCode": "13",
+          "uid": "*****"
+        }
+      },
+      "zone": "ncs"
+    },
+    "idNumberHierarchy": null,
+    "rootBoard": null
+  },
+  "article_id": "6b2b00f01252642c842dee5f",
+  "full_article_verified": true,
+  "note": "Full official article detail, including HTML body.",
+  "record": {
+    "boardRef": "6391373486043d35401d8728",
+    "categoryBoard": {
+      "boardAlias": "l2update",
+      "boardConfigRef": "6391373586043d35401d880c",
+      "boardName": "업데이트",
+      "boardNameI18N": {},
+      "boardSdkUrlPattern": null,
+      "boardState": "published",
+      "boardType": "Notice",
+      "boardUrlPattern": "https://lineage2.plaync.com/board/{boardAlias}/view?articleId={articleId}",
+      "docMetaVersion": "0.0.2",
+      "hierarchy": {
+        "friend": null,
+        "parent": null,
+        "root": null,
+        "subTree": {
+          "treeId": null,
+          "treeRoot": null
+        }
+      },
+      "id": "6391373486043d35401d8728",
+      "language": "",
+      "meta": {
+        "version": "0.0.2"
+      },
+      "metaTags": [
+        "lobby",
+        "searchAllowed"
+      ],
+      "serviceReserved": {
+        "reserved1": {},
+        "reserved2": {},
+        "reserved3": {},
+        "reserved4": {},
+        "serviceReserved": {}
+      },
+      "snow": {
+        "boardId": 2,
+        "parentBoardId": 0,
+        "rootBoardId": 0
+      },
+      "weight": 0
+    },
+    "contentTypeCode": 1,
+    "docMetaVersion": "0.0.3",
+    "emoticonUrl": "https://vod.plaync.com/lineage2/board/lineage2_admin.png",
+    "groupId": "",
+    "hasAttachments": false,
+    "hierarchy": {
+      "parent": "",
+      "reactionParent": "",
+      "root": ""
+    },
+    "id": "6b2b00f01252642c842dee5f",
+    "idNumberHierarchy": {
+      "parent": "",
+      "reactionParent": "",
+      "root": ""
+    },
+    "largeSummary": null,
+    "meta": {
+      "version": "0.0.3"
+    },
+    "metaTags": [
+      "NoticeFeedbackSurvey",
+      "HideVoteCount",
+      "ArticleTemplate",
+      "CommentUiOff"
+    ],
+    "reactions": {
+      "commentCount": 0,
+      "dislikeCount": 0,
+      "likeCount": 0,
+      "recommendCount": 0,
+      "recommendDownCount": 0,
+      "recommendUpCount": 0,
+      "replyCount": 0,
+      "reportCount": 0,
+      "scrapCount": 0,
+      "viewCount": 934,
+      "voteCount": 0
+    },
+    "recentCommentWriter": null,
+    "reservedFields": {
+      "reserved1": {},
+      "reserved2": {},
+      "reserved3": {},
+      "reserved4": {},
+      "serviceReserved": {}
+    },
+    "rootBoard": {
+      "board": {
+        "boardAlias": "l2update",
+        "boardConfigRef": "6391373586043d35401d880c",
+        "boardName": "업데이트",
+        "boardNameI18N": {},
+        "boardSdkUrlPattern": null,
+        "boardState": "published",
+        "boardType": "Notice",
+        "boardUrlPattern": "https://lineage2.plaync.com/board/{boardAlias}/view?articleId={articleId}",
+        "docMetaVersion": "0.0.2",
+        "hierarchy": {
+          "friend": null,
+          "parent": null,
+          "root": null,
+          "subTree": {
+            "treeId": null,
+            "treeRoot": null
+          }
+        },
+        "id": "6391373486043d35401d8728",
+        "language": "",
+        "meta": {
+          "version": "0.0.2"
+        },
+        "metaTags": [
+          "lobby",
+          "searchAllowed"
+        ],
+        "serviceReserved": {
+          "reserved1": {},
+          "reserved2": {},
+          "reserved3": {},
+          "reserved4": {},
+          "serviceReserved": {}
+        },
+        "snow": {
+          "boardId": 2,
+          "parentBoardId": 0,
+          "rootBoardId": 0
+        },
+        "weight": 0
+      },
+      "boardConfigs": {
+        "article": {
+          "auth": {
+            "read": {
+              "acl": [
+                "All"
+              ],
+              "level": {
+                "enabled": false,
+                "level": 0
+              }
+            },
+            "txns": [
+              "Read",
+              "Write",
+              "Delete",
+              "Modify"
+            ],
+            "write": {
+              "acl": [
+                "Admin"
+              ],
+              "level": {
+                "enabled": false,
+                "level": 0
+              }
+            }
+          },
+          "contentActions": [
+            "Scrap",
+            "Vote",
+            "Like",
+            "Recommend",
+            "Report"
+          ],
+          "enabled": true,
+          "sort": "TimeDesc",
+          "tempCount": 5,
+          "useHotRecommendedContent": false,
+          "useReply": true
+        },
+        "boardConfName": "업데이트-2-0",
+        "comment": {
+          "auth": {
+            "read": {
+              "acl": [
+                "All"
+              ],
+              "level": {
+                "enabled": false,
+                "level": 0
+              }
+            },
+            "txns": [
+              "Read",
+              "Write",
+              "Delete",
+              "Modify"
+            ],
+            "write": {
+              "acl": [
+                "All"
+              ],
+              "level": {
+                "enabled": false,
+                "level": 0
+              }
+            }
+          },
+          "contentActions": [
+            "Scrap",
+            "Vote",
+            "Like",
+            "Recommend",
+            "Report"
+          ],
+          "enabled": true,
+          "sort": "TimeDesc",
+          "tempCount": 5,
+          "useHotRecommendedContent": false,
+          "useReply": true
+        },
+        "description": "fromSnow3",
+        "docMetaVersion": "0.0.2",
+        "id": "6391373586043d35401d880c",
+        "meta": {
+          "version": "0.0.2"
+        },
+        "propertiesValue": null,
+        "rssEnabled": true,
+        "rssFeedSize": 0,
+        "search": "Public",
+        "top": {
+          "enabled": true,
+          "sort": "TimeDesc"
+        }
+      },
+      "boardDepth": 0,
+      "category": false,
+      "rootBoard": null,
+      "rootBoardConfigs": null,
+      "servicesConfigs": null,
+      "userPermissions": null
+    },
+    "rootBoardRef": "6391373486043d35401d8728",
+    "searchSummary": null,
+    "serviceRef": "638ed2ebb73f050c67d81732",
+    "snow": {
+      "contentId": 50045845
+    },
+    "statusCode": 1,
+    "summary": " ",
+    "thumbnailUrl": null,
+    "thumbnailUrlList": [],
+    "timestamps": {
+      "commentedAt": "1970-01-01T00:00:00.001Z",
+      "commentedEpoch": 0,
+      "localOffsetHours": 0,
+      "postDateTime": "2026-12-22 23:00:00.395",
+      "postedAt": "2026-12-22T23:00:00.395Z",
+      "postedEpoch": 1797980400,
+      "publishedAt": "2026-12-22T23:00:00.395Z",
+      "publishedDateTime": null,
+      "updateDateTime": "2026-12-22 23:00:18.725",
+      "updatedAt": "2026-12-22T23:00:18.725Z",
+      "updatedEpoch": 1797980418,
+      "version": "0.0.3"
+    },
+    "title": "[BASIC] 12월 23일(수) 업데이트 안내",
+    "userReactionCodes": [],
+    "visibilityCode": 1,
+    "voteRef": null,
+    "writer": {
+      "admin": true,
+      "gameUser": {
+        "communityLevel": {
+          "level": 0,
+          "levelKey": null,
+          "rank": 0,
+          "score": 0
+        },
+        "gameCharacterId": "",
+        "gameCharacterName": "",
+        "gameCode": 0,
+        "gameGroupId": "",
+        "gameGroupMemberRank": "",
+        "gameServerId": "",
+        "gameUniqueGroupId": "",
+        "gameUserUid": ""
+      },
+      "loginUser": {
+        "admin": true,
+        "banned": false,
+        "name": "admin",
+        "serviceCode": "13",
+        "uid": "*****"
+      }
+    },
+    "zone": "ncs"
+  },
+  "source": "official NCSoft l2update list API",
+  "source_url": "https://lineage2.plaync.com/board/l2update/view?articleId=6b2b00f01252642c842dee5f"
+}
